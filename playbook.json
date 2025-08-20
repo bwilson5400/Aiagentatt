@@ -1,0 +1,50 @@
+{
+  "quickPrompts": [
+    {
+      "label": "OPUS \u2022 Upgrade workflow",
+      "text": "Walk me through a clean upgrade flow in OPUS and note common gotchas. Ask me clarifying questions first."
+    },
+    {
+      "label": "Pitch \u2022 Fiber vs Cable",
+      "text": "Give me a tight 30\u2011second pitch to switch from cable internet to AT&T fiber for a small business."
+    },
+    {
+      "label": "Rebuttal \u2022 Price match",
+      "text": "The customer says a competitor is cheaper. Help me reframe on total value, incentives, and long\u2011term cost."
+    },
+    {
+      "label": "Accessories attach",
+      "text": "Suggest 3 accessory bundles that fit the customer's device and lifestyle. Include one budget option."
+    },
+    {
+      "label": "Ethics & compliance",
+      "text": "List do's and don'ts for ethical selling and privacy when handling customer data in store."
+    }
+  ],
+  "checklists": [
+    {
+      "title": "Wireless Sales Discovery (Quick)",
+      "items": [
+        "Customer type: Consumer / Business",
+        "Current carrier + tenure",
+        "Lines needed (phone/tablet/watch)",
+        "Usage profile: data, hotspot, international",
+        "Device condition & trade\u2011in eligibility",
+        "Discounts: FAN/Employee/Autopay/Bundle",
+        "Internet: AIA/Fiber eligibility address checked",
+        "Credit check & ID ready"
+      ]
+    },
+    {
+      "title": "After-Sale Follow\u2011Through",
+      "items": [
+        "Transfer content + set up apps",
+        "Explain bill, taxes, due today vs monthly",
+        "Enroll in Autopay + paperless",
+        "Accessory protection & cases installed",
+        "Schedule check\u2011in in 3\u20135 days",
+        "Document notes for manager"
+      ]
+    }
+  ]
+}
